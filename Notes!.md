@@ -19,7 +19,7 @@ A couple tricks that I found, that you may or may not ever use but took me a bit
 
 TERMINAL/VIM
 
-command			meaning
+`command`			meaning
 
 `u`			undo
 
