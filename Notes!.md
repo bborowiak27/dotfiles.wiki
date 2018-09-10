@@ -71,7 +71,7 @@ Standard flow of how I typically work is as follows:
 10. Have someone review your changes, merge your branch and then delete the branch.
 
 
-** `git add` is needed if you have new files to add. git add -p should be what you use when just making changes or adding things to existing files. It will prompt you for each change so that there’s no doubt about what you are committing. 
+** `git add` is needed if you have new files to add. `git add -p` should be what you use when just making changes or adding things to existing files. It will prompt you for each change so that there’s no doubt about what you are committing. 
 
 GIT CONTINUED
 
