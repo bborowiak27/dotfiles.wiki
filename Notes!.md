@@ -51,6 +51,7 @@ TERMINAL/VIM
 
 `gUiw`			capitalize current word	
 
+`pbcopy < ~/.ssh/id_rsa.pub` copy your ssh key
 
 GIT 
 
